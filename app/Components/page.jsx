@@ -1,6 +1,6 @@
 "use client"
-import { useRef, useState } from "react";
-export default function Home(){
+import { useState } from "react";
+export default function Management(){
     const [inputs,setInputs]=useState({title:'',price:'',Ads:'',Taxes:'',count:'',discount:'',category:''})
     const [table,setTable]=useState([]);
     const [editedIndex,setEditedIndex]=useState(null);
